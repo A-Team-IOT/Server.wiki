@@ -40,6 +40,7 @@ client.on(deviceID, light); //From Board
 
 Data is sent on a listener on the deviceID, so that’s not needed. Component id will likely be used to identify what functions to call, and data will be the single associated piece of data. This could be expanded, but I can’t think of a use case for receiving more than one piece of data for a single component.
 `{`
+`"id": String, `
 `"component_id": String, `
 `“data”: String`
 `}`
